@@ -1,4 +1,4 @@
-http://13.233.142.142:5055/
+
 # 🐾 AI Animal Detection using Amazon Rekognition AND DYNAMO DB
 
 ## 📌 Project Overview
@@ -315,10 +315,12 @@ The Lambda execution role requires permissions for:
 
 # 📸 Sample Output
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8d4b8a8-c413-4e3e-82a8-9cc6cbf3f6c1" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1e279b39-13ca-44d1-af77-be148ae33f62" />
+
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9e367159-fec7-499d-9e73-3c11e2cb7f01" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6e3afac4-089f-4541-996f-588f7f745afe" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1e279b39-13ca-44d1-af77-be148ae33f62" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8d4b8a8-c413-4e3e-82a8-9cc6cbf3f6c1" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45f1109b-d5a4-4b83-aaf5-daedd26e6b0d" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d34a559-188d-4449-8f05-eef7faa9d123" />
 
