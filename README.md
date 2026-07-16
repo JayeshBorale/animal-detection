@@ -326,6 +326,4 @@ The Lambda execution role requires permissions for:
 
 ---
 
-# 📄 License
 
-This project is developed for educational and learning purposes. It demonstrates the integration of AWS Lambda, Amazon S3, Amazon Rekognition, Amazon API Gateway, and Amazon DynamoDB to build an AI-powered animal detection and counting application.
